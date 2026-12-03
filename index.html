@@ -677,7 +677,7 @@ function traiterOperation(evenement) {
 
   // 7. L'opération précédente reçoit son nombre de jours et son intérêt
   if (derniere) {
-    derniere.jours = Math.round((dateVal - derniere.dateVal) / JOUR_MS);
+    derniere.jours = Math.abs(Math.round((dateVal - derniere.dateVal) / JOUR_MS));
     derniere.interet = calculerInteret(derniere.solde, tauxAnnuel, derniere.jours);
   }
 
